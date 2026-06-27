@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+I am Onety Two, a comp. sci. student in RSA.
+
+I am currently learning the basics of programming.
+
+Languages I know are Java, Python and SQL.
+
+
 <!--
 **OnetyTwo/OnetyTwo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
